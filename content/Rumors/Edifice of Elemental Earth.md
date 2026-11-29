@@ -1,0 +1,1 @@
+"The Fist of Telith" is rumored to have lain somewhere in the lands of old Zahar. Since its fall, the location is unknown.

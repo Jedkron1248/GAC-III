@@ -1,0 +1,5 @@
+### Temple of the Hearthfire
+- **Matriarch Aundëmë**: The ranking member of the Temple of the Hearthfire and childhood friend of [[The Palace District|Lady Syrena Basilio]]. An ageless beauty seeming much younger than her 41 years of age, with long black hair and compassionate brown eyes. She has told the party of an old shrine of her goddess built back in the elven days that might be able to cure the Prefect's malady. She has been unable to locate it, but has tasked the party with this urgent and secretive task. 
+### Solar Citadel
+- **The Patriarch (Name Unknown):** Leader of the Soalr Citadel in Cyfaraun.
+- **Prelate Romus**: Aging crusader of Ammonar. Recieved the party and took custody of the fragments of the Tablet of Destiny. Referred the party to his friend [[The Tower of Knowledge|Mentenus Cavië]] for the smaller pieces. 

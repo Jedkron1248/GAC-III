@@ -1,0 +1,1 @@
+- **Prefect Justirius Tavicus Basilio**: The Prefect and ruler of Cyfaraun. Has grown increasingly erratic in behavior of late, causing concern. The party knows that he suffered a horse riding accident and was killed instantly. Despite [[The Empyrean Temples|Matriarch Aundëmë]]'s warnings, his wife Syrena Austiria asked her to bring him back. 

@@ -1,0 +1,1 @@
+Andronikos' research suggests there could be a Furnace of Elemental Fire somewhere on the volcanic island in the midst of Lake Laman.

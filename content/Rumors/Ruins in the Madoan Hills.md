@@ -1,0 +1,1 @@
+The supposed location of some ruins, discovered in the broken stained glass of the meeting (beetle) room of Turos Viator.

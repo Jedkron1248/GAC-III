@@ -1,0 +1,1 @@
+An ancient Elven shrine to Demara, rumored to be able to cure the afflicted, so long as they are pure of heart. Hidden somewhere in the Viaspen Forest, the legend goes.

@@ -1,0 +1,1 @@
+Rumors from a lumber merchant in Cyfaraun say that the Istrith Forest is overrun by manticores and winged orcs, and that an ancient elven capital lies somewhere within. The reliability of the musings of a drunk is left for the listener to determine.
