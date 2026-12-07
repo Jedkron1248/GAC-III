@@ -2,6 +2,6 @@
 **Effect:** Magic, Bonus; Extra bonus vs Humanoids.
 **Origin:** Wielded by Zakiti, the Lady Below; taken from her corpse as spoils.
 **ID?:** Tower of Knowledge
-**Held:** Storage
+**Held:** [[Hracken]]
 
 #weapon #greataxe #ToK #zaharan #buriedtemple 

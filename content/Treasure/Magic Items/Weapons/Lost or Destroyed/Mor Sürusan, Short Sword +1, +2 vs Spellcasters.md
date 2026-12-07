@@ -2,6 +2,6 @@
 **Effect:** Magic, Bonus; Extra bonus vs Spellcasters.
 **Origin:** Once wielded by Drusus, self-styled bandit king on the [[Buried Temple]].
 **I.D.?:** Tower of Knowledge
-**Held:** [[Ardal]]
+**Held:** DESTROYED by grey goo under Cyfaraun
 
-#weapon #shortsword #ToK #auran #buriedtemple 
+#weapon #shortsword #ToK #auran #buriedtemple #destroyed

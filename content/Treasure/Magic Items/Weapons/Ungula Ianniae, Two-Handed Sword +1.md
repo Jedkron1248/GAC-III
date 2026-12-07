@@ -2,6 +2,6 @@
 **Effect:** Magic, Bonus
 **Origin:** Taken from the sealed vault in [[Turos Viator]]
 **ID?:** Combat, by [[Ulyuna]]
-**Held:** [[Ulyuna]]
+**Held:** Storage
 
 #weapon #twohandsword #training-battle #empyrean #TurosViator 
