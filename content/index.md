@@ -11,3 +11,5 @@ It is my hope that this work serves you well, dear reader. May the reading of it
 
 ~ [[Hikarius Iudexius]], Judge
 
+______
+Current in-Game date: Vinethelen 13, 381

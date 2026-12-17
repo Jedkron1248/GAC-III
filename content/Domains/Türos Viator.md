@@ -1,4 +1,4 @@
-Number of Hexes:
+Number of Hexes: 
 Min. Stronghold Value:
 
 Current Morale:
